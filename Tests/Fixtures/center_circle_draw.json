@@ -1,0 +1,16 @@
+[
+  { "deviceId": 1, "timestamp": 80.00, "touches": [{ "id": 50, "position": { "x": 0.70, "y": 0.45 }, "pressure": 0.3, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.02, "touches": [{ "id": 50, "position": { "x": 0.6732, "y": 0.55 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.04, "touches": [{ "id": 50, "position": { "x": 0.60, "y": 0.6232 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.06, "touches": [{ "id": 50, "position": { "x": 0.50, "y": 0.65 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.08, "touches": [{ "id": 50, "position": { "x": 0.40, "y": 0.6232 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.10, "touches": [{ "id": 50, "position": { "x": 0.3268, "y": 0.55 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.12, "touches": [{ "id": 50, "position": { "x": 0.30, "y": 0.45 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.14, "touches": [{ "id": 50, "position": { "x": 0.3268, "y": 0.35 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.16, "touches": [{ "id": 50, "position": { "x": 0.40, "y": 0.2768 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.18, "touches": [{ "id": 50, "position": { "x": 0.50, "y": 0.25 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.20, "touches": [{ "id": 50, "position": { "x": 0.60, "y": 0.2768 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.22, "touches": [{ "id": 50, "position": { "x": 0.6732, "y": 0.35 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.24, "touches": [{ "id": 50, "position": { "x": 0.70, "y": 0.45 }, "pressure": 0.3, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }] },
+  { "deviceId": 1, "timestamp": 80.26, "touches": [] }
+]

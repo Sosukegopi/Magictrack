@@ -1,0 +1,42 @@
+[
+  {
+    "deviceId": 1,
+    "timestamp": 70.00,
+    "touches": [{ "id": 40, "position": { "x": 0.05, "y": 0.92 }, "pressure": 0.3, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } }]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 70.08,
+    "touches": []
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 70.50,
+    "touches": [{ "id": 41, "position": { "x": 0.95, "y": 0.92 }, "pressure": 0.3, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } }]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 70.58,
+    "touches": []
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 71.00,
+    "touches": [{ "id": 42, "position": { "x": 0.05, "y": 0.08 }, "pressure": 0.3, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } }]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 71.08,
+    "touches": []
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 71.50,
+    "touches": [{ "id": 43, "position": { "x": 0.95, "y": 0.08 }, "pressure": 0.3, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } }]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 71.58,
+    "touches": []
+  }
+]

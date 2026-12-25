@@ -1,0 +1,19 @@
+# Build artifacts & local caches
+.build/
+.build.nosync/
+.venv/
+.venv.nosync/
+.swiftpm/
+dist/
+*.dmg
+
+# Local tooling & mindmap outputs
+graphify-out/
+
+# IDE & macOS metadata
+*.xcodeproj
+*.xcworkspace
+*.xcuserstate
+.DS_Store
+.vscode/
+.idea/

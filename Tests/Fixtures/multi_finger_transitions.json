@@ -1,0 +1,60 @@
+[
+  {
+    "deviceId": 1,
+    "timestamp": 100.00,
+    "touches": [
+      { "id": 70, "position": { "x": 0.05, "y": 0.40 }, "pressure": 0.25, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } }
+    ]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 100.02,
+    "touches": [
+      { "id": 70, "position": { "x": 0.05, "y": 0.50 }, "pressure": 0.28, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 5.0 } }
+    ]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 100.04,
+    "touches": [
+      { "id": 70, "position": { "x": 0.05, "y": 0.50 }, "pressure": 0.28, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } },
+      { "id": 71, "position": { "x": 0.08, "y": 0.40 }, "pressure": 0.25, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } }
+    ]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 100.06,
+    "touches": [
+      { "id": 70, "position": { "x": 0.05, "y": 0.60 }, "pressure": 0.28, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 5.0 } },
+      { "id": 71, "position": { "x": 0.08, "y": 0.50 }, "pressure": 0.28, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 5.0 } }
+    ]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 100.08,
+    "touches": [
+      { "id": 70, "position": { "x": 0.05, "y": 0.60 }, "pressure": 0.28, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } }
+    ]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 100.10,
+    "touches": [
+      { "id": 70, "position": { "x": 0.05, "y": 0.55 }, "pressure": 0.28, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": -2.5 } }
+    ]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 100.12,
+    "touches": [
+      { "id": 70, "position": { "x": 0.05, "y": 0.55 }, "pressure": 0.28, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": 0.0 } },
+      { "id": 72, "position": { "x": 0.07, "y": 0.50 }, "pressure": 0.25, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } },
+      { "id": 73, "position": { "x": 0.09, "y": 0.45 }, "pressure": 0.25, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } }
+    ]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 100.14,
+    "touches": []
+  }
+]

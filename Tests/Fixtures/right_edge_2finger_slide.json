@@ -1,0 +1,23 @@
+[
+  {
+    "deviceId": 1,
+    "timestamp": 40.0,
+    "touches": [
+      { "id": 20, "position": { "x": 0.92, "y": 0.65 }, "pressure": 0.25, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } },
+      { "id": 21, "position": { "x": 0.96, "y": 0.55 }, "pressure": 0.25, "size": 0.8, "state": "making", "velocity": { "x": 0.0, "y": 0.0 } }
+    ]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 40.02,
+    "touches": [
+      { "id": 20, "position": { "x": 0.92, "y": 0.45 }, "pressure": 0.30, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": -10.0 } },
+      { "id": 21, "position": { "x": 0.96, "y": 0.35 }, "pressure": 0.30, "size": 0.8, "state": "touching", "velocity": { "x": 0.0, "y": -10.0 } }
+    ]
+  },
+  {
+    "deviceId": 1,
+    "timestamp": 40.04,
+    "touches": []
+  }
+]
